@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>دانلود رسمی v2rayMax — اندروید و ویندوز</title>
+<style>
+  :root {
+    --bg: #0F1218;
+    --card: #181C24;
+    --border: #282E3A;
+    --text: #F3F4F6;
+    --muted: #9CA3AF;
+    --orange: #FF6B00;
+    --orange-light: #FF9436;
+    --pill-bg: #271C12;
+    --pill-border: #6E3912;
+    --green-bg: #102B1F;
+    --green-text: #4ADE80;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: "Segoe UI", Tahoma, system-ui, -apple-system, sans-serif;
+    background: radial-gradient(circle at top, #1D1A18 0%, var(--bg) 52%);
+    color: var(--text);
+    display: flex;
+    justify-content: center;
+    padding: 28px 16px 40px;
+  }
+  .wrap {
+    width: 100%;
+    max-width: 540px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .hero {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 24px 20px;
+    text-align: center;
+    box-shadow: 0 14px 36px rgba(0, 0, 0, 0.35);
+  }
+  .logo-wrap {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    direction: ltr;
+    margin-bottom: 10px;
+  }
+  .logo-svg { width: 42px; height: 42px; }
+  .brand-title { font-size: 26px; font-weight: 900; letter-spacing: -0.5px; }
+  .hero p {
+    margin: 6px 0 14px;
+    font-size: 13.5px;
+    color: var(--muted);
+    line-height: 1.8;
+  }
+  .badges {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+  }
+  .badge {
+    font-size: 11.5px;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background: var(--green-bg);
+    color: var(--green-text);
+    border: 1px solid rgba(74, 222, 128, 0.25);
+  }
+  .section {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .sec-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 4px;
+  }
+  .sec-title {
+    font-size: 16px;
+    font-weight: 800;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .ver-pill {
+    font-size: 11.5px;
+    font-weight: 700;
+    padding: 3px 9px;
+    border-radius: 999px;
+    background: var(--pill-bg);
+    color: var(--orange-light);
+    border: 1px solid var(--pill-border);
+    direction: ltr;
+  }
+  .dl-btn {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 14px 16px;
+    border-radius: 13px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 13.5px;
+    transition: transform 0.12s ease, filter 0.15s ease;
+  }
+  .dl-btn:hover { transform: translateY(-1px); filter: brightness(1.06); }
+  .dl-btn.primary {
+    background: linear-gradient(135deg, var(--orange), var(--orange-light));
+    color: #FFFFFF;
+    box-shadow: 0 6px 18px rgba(255, 107, 0, 0.28);
+  }
+  .dl-btn.secondary {
+    background: #222733;
+    color: var(--text);
+    border: 1px solid var(--border);
+  }
+  .dl-sub {
+    display: block;
+    font-size: 11.5px;
+    font-weight: 500;
+    opacity: 0.88;
+    margin-top: 2px;
+  }
+  .dl-arrow {
+    font-size: 18px;
+    flex-shrink: 0;
+  }
+  .note {
+    font-size: 12px;
+    color: var(--muted);
+    line-height: 1.75;
+    margin: 2px 2px 0;
+  }
+  .support-card {
+    background: var(--pill-bg);
+    border: 1px solid var(--pill-border);
+    border-radius: 18px;
+    padding: 16px 18px;
+    text-align: center;
+  }
+  .support-card h3 {
+    margin: 0 0 6px;
+    font-size: 15px;
+    color: var(--orange-light);
+  }
+  .support-card p {
+    margin: 0 0 12px;
+    font-size: 12.5px;
+    color: var(--muted);
+  }
+  .support-btns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+  .sup-btn {
+    padding: 11px 12px;
+    border-radius: 11px;
+    text-decoration: none;
+    font-weight: 800;
+    font-size: 13px;
+    color: #fff;
+    background: var(--orange);
+    display: block;
+  }
+  .sup-btn.rubika { background: #2D3342; border: 1px solid var(--border); }
+  .footer {
+    text-align: center;
+    font-size: 11.5px;
+    color: var(--muted);
+    margin-top: 4px;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <div class="logo-wrap">
+      <svg class="logo-svg" viewBox="0 0 36 36" fill="none">
+        <rect width="36" height="36" rx="9" fill="#1E293B"/>
+        <path d="M9 10L18 27L27 10H22.2L18 18.6L13.8 10H9Z" fill="#FF6B00"/>
+        <path d="M13.8 10L18 18.6L22.2 10H19.4L18 13.2L16.6 10H13.8Z" fill="#FFFFFF"/>
+      </svg>
+      <span class="brand-title">v2rayMax</span>
+    </div>
+    <p>نسخه رسمی، سریع و بهینه‌شده برای اینترنت ایران — با اتصال و سویچ خودکار، بایپس سایت‌های ایرانی، پینگ واقعی و نمایش حجم اشتراک.</p>
+    <div class="badges">
+      <span class="badge">Xray-core v25.12.8</span>
+      <span class="badge">سویچ خودکار بدون قطعی</span>
+      <span class="badge">بایپس هوشمند ایران</span>
+    </div>
+  </header>
+
+  <!-- Android Section -->
+  <section class="section">
+    <div class="sec-head">
+      <div class="sec-title">📱 دانلود نسخه اندروید (موبایل)</div>
+      <span class="ver-pill">v1.10.34</span>
+    </div>
+    <a class="dl-btn primary" href="https://github.com/amirpmid/v2rayMax-Download/releases/latest/download/v2rayMax_1.10.34_universal.apk">
+      <span>
+        دانلود نسخه جامع همه گوشی‌ها (پیشنهادی)
+        <span class="dl-sub">سازگار با تمام گوشی‌های اندرویدی جدید و قدیمی • ۹۲ مگابایت</span>
+      </span>
+      <span class="dl-arrow">⬇</span>
+    </a>
+    <a class="dl-btn secondary" href="https://github.com/amirpmid/v2rayMax-Download/releases/latest/download/v2rayMax_1.10.34_arm64-v8a.apk">
+      <span>
+        دانلود نسخه سبک گوشی‌های جدید (arm64-v8a)
+        <span class="dl-sub">مناسب گوشی‌های ۶۴ بیتی اندروید • ۳۴ مگابایت</span>
+      </span>
+      <span class="dl-arrow">⬇</span>
+    </a>
+    <p class="note">نکته: پس از نصب، لینک اشتراک خود را اضافه کنید تا سرورها خودکار بروزرسانی و به سریع‌ترین سرور متصل شوند.</p>
+  </section>
+
+  <!-- Windows Section -->
+  <section class="section">
+    <div class="sec-head">
+      <div class="sec-title">💻 دانلود نسخه ویندوز (کامپیوتر و لپ‌تاپ)</div>
+      <span class="ver-pill">v2.1.1</span>
+    </div>
+    <a class="dl-btn primary" href="https://github.com/amirpmid/v2rayMax-Download/releases/latest/download/v2rayMax_2.1.1_Windows_x64.zip">
+      <span>
+        دانلود نسخه ۶۴ بیتی ویندوز (64-bit)
+        <span class="dl-sub">مناسب اکثر ویندوزهای ۱۰ و ۱۱ • ۲۲ مگابایت</span>
+      </span>
+      <span class="dl-arrow">⬇</span>
+    </a>
+    <a class="dl-btn secondary" href="https://github.com/amirpmid/v2rayMax-Download/releases/latest/download/v2rayMax_2.1.1_Windows_x86_32bit.zip">
+      <span>
+        دانلود نسخه ۳۲ بیتی ویندوز (32-bit)
+        <span class="dl-sub">مناسب سیستم‌ها و ویندوزهای ۳۲ بیتی • ۲۲ مگابایت</span>
+      </span>
+      <span class="dl-arrow">⬇</span>
+    </a>
+    <p class="note">راهنما: فایل ZIP را ابتدا از حالت فشرده خارج (Extract) کنید، سپس وارد پوشه شده و روی <b>v2rayMax.exe</b> کلیک کنید.</p>
+  </section>
+
+  <!-- Support Card -->
+  <section class="support-card">
+    <h3>خرید اشتراک، تمدید و پشتیبانی مستقیم</h3>
+    <p>آیدی رسمی پشتیبانی: <b dir="ltr">@amir_pmid</b></p>
+    <div class="support-btns">
+      <a class="sup-btn" href="https://t.me/amir_pmid" target="_blank" rel="noopener">تلگرام (@amir_pmid)</a>
+      <a class="sup-btn rubika" href="https://rubika.ir/amir_pmid" target="_blank" rel="noopener">روبیکا (@amir_pmid)</a>
+    </div>
+  </section>
+
+  <footer class="footer">v2rayMax Official Download Page • @amir_pmid</footer>
+</div>
+</body>
+</html>
